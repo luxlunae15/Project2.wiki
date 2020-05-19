@@ -1,6 +1,6 @@
-#Welcome to the Project2 wiki!
+### Welcome to the Project2 wiki!
 
-##2020-05-19
+## 2020-05-19
 > * README.md 파일 작성 완료
 > * 프로젝트 스켈레톤 파일 main.c 업로드 완료
 > * filestat 함수 구현 완료
